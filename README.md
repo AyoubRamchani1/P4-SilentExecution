@@ -147,6 +147,19 @@ The purpose is to understand selected cybersecurity concepts through a controlle
 
 GitHub: [AyoubRamchani1](https://github.com/AyoubRamchani1)
 
+
+## Screenshots
+
+### Security Operations Center Dashboard
+
+![Dashboard Overview](screenshots/dashboard1.png)
+
+### Event Logs, Calculator and Simulation Console
+
+![Dashboard Details](screenshots/dashboard2.png)
+
+
+
 ## License
 
 This project is provided for educational purposes.
