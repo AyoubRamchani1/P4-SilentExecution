@@ -1,3 +1,7 @@
+[![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)](https://www.python.org/)
+[![Flask](https://img.shields.io/badge/Flask-3.1.3-black?logo=flask)](https://flask.palletsprojects.com/)
+![Project](https://img.shields.io/badge/Project-Educational-success)
+
 
 # Silent Execution Simulator
 
