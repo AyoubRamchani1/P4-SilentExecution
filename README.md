@@ -167,3 +167,13 @@ GitHub: [AyoubRamchani1](https://github.com/AyoubRamchani1)
 ## License
 
 This project is provided for educational purposes.
+
+## AI Assistance and External Tools
+
+ChatGPT (OpenAI) was used as an AI-assisted development tool
+to support code generation, code explanations, debugging,
+and project documentation.
+
+The project was implemented, integrated, and tested by the author.
+All functionalities were tested in the local development environment.
+
