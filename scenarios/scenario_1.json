@@ -1,0 +1,12 @@
+
+{
+    "scenario": 1,
+    "description": "Profil navigateur fictif complet",
+    "profile": {
+        "identifiants": 2,
+        "cookies": 3,
+        "historique": 2
+    },
+    "files": ["F01", "F02"],
+    "expected_total": 7
+}
