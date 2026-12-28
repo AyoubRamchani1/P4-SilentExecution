@@ -1,35 +1,32 @@
 
-# P4 – Silent Execution Simulator
+# Silent Execution Simulator
 
-## 1. Présentation du projet
+**Educational Cybersecurity Project | Python · Flask · HTML · CSS**
 
-Silent Execution est un projet pédagogique de cybersécurité qui simule le comportement d'un programme malveillant dans un environnement fictif et contrôlé.
+Silent Execution is an educational cybersecurity simulator designed to demonstrate selected behaviors associated with malicious software in a safe, controlled, and fictional environment.
 
-Le projet permet de visualiser des données fictives de navigateur, de simuler le blocage de fichiers et de suivre les événements dans un journal.
+The project includes a Python command-line application and a web-based dashboard built with Flask.
 
-Il propose deux interfaces :
-- Une application en ligne de commande avec Python.
-- Une interface web interactive développée avec Flask.
+## Features
 
-## 2. Objectifs
+- **Browser Profile Simulation:** Display fictional credentials, cookies, and browsing history.
+- **File Registry:** Manage fictional files and their availability status.
+- **Blocking and Restoration:** Simulate file blocking and recovery.
+- **Repeated Action Detection:** Handle repeated blocking attempts without changing the file state incorrectly.
+- **Event Logging:** Record timestamps, actions, file identifiers, and results.
+- **Web Dashboard:** Monitor simulations, file status, and event logs.
+- **Calculator:** Perform basic arithmetic operations.
 
-- Simuler la lecture d'un profil navigateur fictif.
-- Gérer un registre de fichiers simulés.
-- Simuler le blocage et la restauration de fichiers.
-- Détecter les tentatives répétées de blocage.
-- Enregistrer les événements avec leurs dates.
-- Afficher les résultats dans un tableau de bord.
-
-## 3. Technologies utilisées
+## Technologies
 
 - Python
 - Flask
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JSON
 - Rich
 
-## 4. Architecture du projet
+## Project Structure
 
 ```text
 P4-SilentExecution/
@@ -43,6 +40,7 @@ P4-SilentExecution/
 ├── event_logger.py
 ├── requirements.txt
 ├── README.md
+├── .gitignore
 │
 ├── scenarios/
 │   ├── scenario_1.json
@@ -55,117 +53,100 @@ P4-SilentExecution/
     └── journal.txt
 ```
 
-## 5. Fonctionnalités
+## Simulation Scenarios
 
-### Calculatrice
-- Addition
-- Soustraction
-- Multiplication
-- Division
-- Gestion de la division par zéro
+### Scenario 1 — Complete Fictional Profile
 
-### Simulation des profils navigateur
-Deux scénarios fictifs sont disponibles :
-
-**Scénario 1 :**
-- 2 identifiants
+- 2 credentials
 - 3 cookies
-- 2 éléments d'historique
-- Total : 7 éléments fictifs
+- 2 browsing history entries
+- **Total: 7 fictional elements**
 
-**Scénario 2 :**
-- 1 identifiant
-- 1 élément d'historique
-- Aucun cookie
-- Total : 2 éléments fictifs
+### Scenario 2 — Profile Without Cookies
 
-### Gestion des fichiers
-- Affichage des fichiers fictifs.
-- Blocage des fichiers.
-- Restauration des fichiers.
-- Vérification de leur état.
+- 1 credential
+- 0 cookies
+- 1 browsing history entry
+- **Total: 2 fictional elements**
 
-### Journalisation
-Chaque événement contient :
-- Une date et une heure.
-- Une action.
-- Un identifiant fictif.
-- Un résultat.
+## Installation
 
-### Tableau de bord web
-L'interface Flask permet de :
-- Consulter les statistiques.
-- Lancer les simulations.
-- Visualiser le registre des fichiers.
-- Consulter le journal des événements.
-- Utiliser la calculatrice.
+Clone the repository:
 
-## 6. Installation
+```bash
+git clone https://github.com/AyoubRamchani1/P4-SilentExecution.git
+cd P4-SilentExecution
+```
 
-Cloner ou télécharger le projet, puis ouvrir son dossier dans un terminal.
-
-Créer un environnement virtuel :
+Create a virtual environment:
 
 ```bash
 python -m venv venv
 ```
 
-Activer l'environnement sous Windows PowerShell :
+Activate it on Windows PowerShell:
 
 ```powershell
 .\venv\Scripts\Activate.ps1
 ```
 
-Installer les dépendances :
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## 7. Exécution
+## Usage
 
-### Version console
+### Web Application
 
-```bash
-python main.py
-```
-
-### Version web
+Start the Flask application:
 
 ```bash
 python app.py
 ```
 
-Ouvrir ensuite dans le navigateur :
+Open your browser and visit:
 
-```text
 http://127.0.0.1:5000
+
+### Command-Line Application
+
+Run the console version:
+
+```bash
+python main.py
 ```
 
-## 8. Tests réalisés
+## Validation and Tests
 
-- Vérification des opérations de la calculatrice.
-- Vérification de la division par zéro.
-- Exécution du scénario 1.
-- Exécution du scénario 2.
-- Vérification du blocage des fichiers.
-- Vérification de la restauration.
-- Vérification des doubles tentatives de blocage.
-- Vérification de la journalisation.
-- Vérification de l'interface web.
+The project includes checks for:
 
-## 9. Sécurité et limites
+- Basic calculator operations.
+- Division by zero.
+- Both fictional simulation scenarios.
+- File blocking and restoration.
+- Repeated blocking attempts.
+- Event logging.
+- Web dashboard functionality.
 
-Ce projet est exclusivement pédagogique.
+## Safety and Limitations
 
-Toutes les données de navigateur et tous les fichiers manipulés sont fictifs et gérés en mémoire.
+This project is strictly educational.
 
-L'application ne collecte aucune donnée réelle de navigateur et ne modifie aucun fichier personnel.
+- Browser information is entirely fictional.
+- File operations are simulated using an in-memory registry.
+- The application does not access real browser profiles.
+- The application does not encrypt, delete, or modify personal files.
 
-Il s'agit d'une simulation destinée à comprendre certains mécanismes de cybersécurité et de journalisation des incidents.
+The purpose is to understand selected cybersecurity concepts through a controlled simulation.
 
-## 10. Conclusion
+## Author
 
-Silent Execution permet de comprendre, à travers une simulation contrôlée, le fonctionnement de certaines opérations associées aux incidents de cybersécurité.
+**Ayoub Ramchani**
 
-Le projet combine Python, Flask et une interface web pour présenter les simulations, gérer les états des fichiers fictifs et assurer la traçabilité des événements.
+GitHub: [AyoubRamchani1](https://github.com/AyoubRamchani1)
+
+## License
+
+This project is provided for educational purposes.
