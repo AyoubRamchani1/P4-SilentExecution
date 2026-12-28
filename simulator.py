@@ -23,16 +23,20 @@ class SilentExecutionSimulator:
         profile = get_browser_profile(scenario)
         display_profile_summary(profile)
 
-        for category, count in profile.items():
+        # Lecture simulée et journalisation du nombre d'entrées.
+        for category, entries in profile.items():
+            count = len(entries)
+
             self.logger.log(
                 "LECTURE SIMULÉE",
                 category,
-                f"{count} élément(s) fictif(s)"
+                f"{count} élément(s) fictif(s) traité(s)"
             )
 
         self.show_counters("ÉTAT INITIAL")
         self.registry.display_files()
 
+        # Blocage des fichiers fictifs.
         for file_id in ["F01", "F02"]:
             success, message = self.registry.block_file(file_id)
             self.logger.log("BLOCAGE", file_id, message)
@@ -40,6 +44,7 @@ class SilentExecutionSimulator:
         self.show_counters("APRÈS BLOCAGE")
         self.registry.display_files()
 
+        # Restauration des fichiers fictifs.
         for file_id in ["F01", "F02"]:
             success, message = self.registry.restore_file(file_id)
             self.logger.log("RESTAURATION", file_id, message)
@@ -65,18 +70,21 @@ class SilentExecutionSimulator:
         self.show_counters("ÉTAT INITIAL")
         self.registry.display_files()
 
+        # Première tentative de blocage.
         success, message = self.registry.block_file("F01")
         print(f"\nPremière tentative : {message}")
         self.logger.log("BLOCAGE", "F01", message)
 
         self.show_counters("APRÈS PREMIÈRE TENTATIVE")
 
+        # Deuxième tentative sur le même fichier.
         success, message = self.registry.block_file("F01")
         print(f"\nDeuxième tentative : {message}")
         self.logger.log("BLOCAGE", "F01", message)
 
         self.show_counters("APRÈS DEUXIÈME TENTATIVE")
 
+        # Restauration.
         success, message = self.registry.restore_file("F01")
         print(f"\nRestauration : {message}")
         self.logger.log("RESTAURATION", "F01", message)

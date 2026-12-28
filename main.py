@@ -48,7 +48,7 @@ def show_menu():
     table.add_column("MODULE", style="white")
     table.add_column("DESCRIPTION", style="dim")
 
-    table.add_row("1", "Calculator", "Open the calculator")
+    table.add_row("1", "Calculator", "Open the calculator and launch simulations")
     table.add_row("2", "Scenario 01", "Run simulation with complete profile")
     table.add_row("3", "Scenario 02", "Run simulation without cookies")
     table.add_row("4", "Validation Test", "Test repeated file blocking")
@@ -65,30 +65,49 @@ def main_menu():
         show_header()
         show_menu()
 
-        choice = console.input("[bold cyan]SOC >> Select an option: [/bold cyan]")
+        choice = console.input(
+            "[bold cyan]SOC >> Select an option: [/bold cyan]"
+        )
 
         if choice == "1":
             console.print(Rule("[cyan]CALCULATOR MODULE[/cyan]"))
-            calculator()
-            console.input("\n[dim]Press Enter to return to the SOC menu...[/dim]")
+
+            simulator = SilentExecutionSimulator()
+            calculator(simulator)
+
+            console.input(
+                "\n[dim]Press Enter to return to the SOC menu...[/dim]"
+            )
 
         elif choice == "2":
             console.print(Rule("[cyan]SCENARIO 01[/cyan]"))
+
             simulator = SilentExecutionSimulator()
             simulator.run_simulation(1)
-            console.input("\n[dim]Press Enter to return to the SOC menu...[/dim]")
+
+            console.input(
+                "\n[dim]Press Enter to return to the SOC menu...[/dim]"
+            )
 
         elif choice == "3":
             console.print(Rule("[cyan]SCENARIO 02[/cyan]"))
+
             simulator = SilentExecutionSimulator()
             simulator.run_simulation(2)
-            console.input("\n[dim]Press Enter to return to the SOC menu...[/dim]")
+
+            console.input(
+                "\n[dim]Press Enter to return to the SOC menu...[/dim]"
+            )
 
         elif choice == "4":
             console.print(Rule("[cyan]VALIDATION TEST[/cyan]"))
+
             simulator = SilentExecutionSimulator()
             simulator.run_validation_scenario()
-            console.input("\n[dim]Press Enter to return to the SOC menu...[/dim]")
+
+            console.input(
+                "\n[dim]Press Enter to return to the SOC menu...[/dim]"
+            )
 
         elif choice == "0":
             console.print(

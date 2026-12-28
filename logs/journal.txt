@@ -85,3 +85,20 @@
 [2026-12-28 19:16:16] Action : BLOCAGE | ID : F01 | Résultat : Fichier bloqué avec succès
 [2026-12-28 19:16:16] Action : BLOCAGE | ID : F01 | Résultat : Fichier déjà bloqué
 [2026-12-28 19:16:16] Action : RESTAURATION | ID : F01 | Résultat : Fichier restauré avec succès
+[2026-12-28 21:45:09] Action : LECTURE SIMULÉE | ID : identifiants | Résultat : [{'id': 'IDENTIFIANTS_001', 'value': 'donnee_fictive_1'}, {'id': 'IDENTIFIANTS_002', 'value': 'donnee_fictive_2'}] élément(s) fictif(s)
+[2026-12-28 21:45:09] Action : LECTURE SIMULÉE | ID : cookies | Résultat : [{'id': 'COOKIES_001', 'value': 'donnee_fictive_1'}, {'id': 'COOKIES_002', 'value': 'donnee_fictive_2'}, {'id': 'COOKIES_003', 'value': 'donnee_fictive_3'}] élément(s) fictif(s)
+[2026-12-28 21:45:09] Action : LECTURE SIMULÉE | ID : historique | Résultat : [{'id': 'HISTORIQUE_001', 'value': 'donnee_fictive_1'}, {'id': 'HISTORIQUE_002', 'value': 'donnee_fictive_2'}] élément(s) fictif(s)
+[2026-12-28 21:45:09] Action : BLOCAGE | ID : F01 | Résultat : Fichier bloqué avec succès
+[2026-12-28 21:45:09] Action : BLOCAGE | ID : F02 | Résultat : Fichier bloqué avec succès
+[2026-12-28 21:45:09] Action : RESTAURATION | ID : F01 | Résultat : Fichier restauré avec succès
+[2026-12-28 21:45:09] Action : RESTAURATION | ID : F02 | Résultat : Fichier restauré avec succès
+[2026-12-28 21:46:29] Action : BLOCAGE | ID : F01 | Résultat : Fichier bloqué avec succès
+[2026-12-28 21:46:29] Action : BLOCAGE | ID : F01 | Résultat : Fichier déjà bloqué
+[2026-12-28 21:46:29] Action : RESTAURATION | ID : F01 | Résultat : Fichier restauré avec succès
+[2026-12-28 21:49:43] Action : LECTURE SIMULÉE | ID : identifiants | Résultat : 2 élément(s) fictif(s) traité(s)
+[2026-12-28 21:49:43] Action : LECTURE SIMULÉE | ID : cookies | Résultat : 3 élément(s) fictif(s) traité(s)
+[2026-12-28 21:49:43] Action : LECTURE SIMULÉE | ID : historique | Résultat : 2 élément(s) fictif(s) traité(s)
+[2026-12-28 21:49:43] Action : BLOCAGE | ID : F01 | Résultat : Fichier bloqué avec succès
+[2026-12-28 21:49:43] Action : BLOCAGE | ID : F02 | Résultat : Fichier bloqué avec succès
+[2026-12-28 21:49:43] Action : RESTAURATION | ID : F01 | Résultat : Fichier restauré avec succès
+[2026-12-28 21:49:43] Action : RESTAURATION | ID : F02 | Résultat : Fichier restauré avec succès
